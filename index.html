@@ -1,0 +1,1853 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>BeeFresh Wraps | Fresh Naturally. Wrap Sustainably.</title>
+
+<style>
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial,Helvetica,sans-serif;
+    color:#273021;
+    background:#fbf8ed;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+/* ================= HEADER ================= */
+
+header{
+    height:78px;
+    background:white;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 7%;
+    position:sticky;
+    top:0;
+    z-index:20;
+    box-shadow:0 2px 15px #0001;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:9px;
+    color:#28552d;
+}
+
+.logo svg{
+    width:52px;
+    height:52px;
+}
+
+.logo b{
+    font:700 25px Georgia;
+    color:#2b241c;
+}
+
+.logo strong{
+    font:700 25px Georgia;
+    color:#34713a;
+}
+
+.logo small{
+    display:block;
+    text-align:center;
+    letter-spacing:4px;
+    font-size:8px;
+    color:#302a22;
+}
+
+nav{
+    display:flex;
+    gap:25px;
+    align-items:center;
+}
+
+nav a{
+    font-weight:700;
+}
+
+nav a:hover{
+    color:#317239;
+}
+
+.cartBtn,
+.add,
+.checkout{
+    border:0;
+    background:#f3b51b;
+    padding:12px 20px;
+    border-radius:25px;
+    font-weight:800;
+    cursor:pointer;
+}
+
+.cartBtn:hover,
+.add:hover,
+.checkout:hover{
+    background:#dfa20d;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+    min-height:620px;
+    padding:70px 9%;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    align-items:center;
+    background:linear-gradient(120deg,#fff8dc,#edf2df);
+}
+
+.kicker{
+    font-size:12px;
+    letter-spacing:2.5px;
+    font-weight:900;
+    color:#63702e;
+    margin-bottom:15px;
+}
+
+h1{
+    font:700 68px/1 Georgia;
+    color:#2a2118;
+    margin-bottom:25px;
+}
+
+h1 em{
+    color:#35733a;
+    font-style:normal;
+}
+
+.hero p{
+    max-width:570px;
+    font-size:18px;
+    line-height:1.7;
+    color:#5c6658;
+}
+
+.buttons{
+    display:flex;
+    gap:12px;
+    margin:28px 0;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 23px;
+    border-radius:7px;
+    font-weight:800;
+    border:1px solid #d9d3c3;
+}
+
+.green{
+    background:#2e6632;
+    color:white;
+    border-color:#2e6632;
+}
+
+.green:hover{
+    background:#234f27;
+}
+
+.features{
+    display:flex;
+    gap:18px;
+    font-size:13px;
+    font-weight:700;
+    color:#53604d;
+}
+
+/* ================= HERO VISUAL ================= */
+
+.heroVisual{
+    height:450px;
+    position:relative;
+}
+
+.honeyBottle{
+    position:absolute;
+    right:20%;
+    bottom:30px;
+    width:150px;
+    height:260px;
+    background:linear-gradient(
+        90deg,
+        #c97807,
+        #f5c23c,
+        #c97807
+    );
+    border:4px solid #a9650b;
+    border-radius:20px 20px 35px 35px;
+    box-shadow:12px 18px 20px #0002;
+    transform:rotate(4deg);
+}
+
+.honeyBottle:before{
+    content:"";
+    position:absolute;
+    width:90px;
+    height:28px;
+    background:#60451f;
+    top:-27px;
+    left:26px;
+    border-radius:6px;
+}
+
+.bLabel{
+    position:absolute;
+    left:12px;
+    right:12px;
+    top:80px;
+    background:#fff8dd;
+    text-align:center;
+    padding:13px 3px;
+    color:#2d5d31;
+}
+
+.bLabel b{
+    font:700 20px Georgia;
+}
+
+.bLabel small,
+.bLabel strong{
+    display:block;
+    font-size:9px;
+    margin-top:5px;
+}
+
+.wraps{
+    position:absolute;
+    left:8%;
+    bottom:40px;
+    width:260px;
+}
+
+.wrap{
+    height:58px;
+    border-radius:9px;
+    margin-top:-12px;
+    box-shadow:6px 8px 10px #0002;
+    border:2px solid #d4bd69;
+}
+
+.wA{
+    background:#e8cf54;
+}
+
+.wB{
+    background:#f0eee1;
+}
+
+.wC{
+    background:#78935e;
+}
+
+.bee{
+    position:absolute;
+    top:25px;
+    right:12%;
+    font-size:70px;
+}
+
+/* ================= INFO ================= */
+
+.infoStrip{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    background:#244d29;
+    color:white;
+    padding:27px 9%;
+    gap:20px;
+}
+
+.infoStrip div{
+    border-right:1px solid #ffffff44;
+    padding-right:15px;
+}
+
+.infoStrip div:last-child{
+    border:0;
+}
+
+.infoStrip b{
+    color:#e8b82b;
+    margin-right:7px;
+}
+
+.infoStrip small{
+    display:block;
+    margin-top:7px;
+    color:#dbe4d6;
+}
+
+/* ================= SECTIONS ================= */
+
+section{
+    padding:85px 8%;
+}
+
+.head{
+    display:flex;
+    justify-content:space-between;
+    align-items:end;
+    margin-bottom:35px;
+}
+
+.head h2,
+.story h2,
+.contact h2{
+    font:700 42px Georgia;
+    margin:0;
+    color:#2d281f;
+}
+
+.head p{
+    color:#687164;
+}
+
+/* ================= PRODUCTS ================= */
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:24px;
+}
+
+.card{
+    background:white;
+    border-radius:14px;
+    overflow:hidden;
+    border:1px solid #e5dfd0;
+    box-shadow:0 9px 22px #0000000d;
+}
+
+.pic{
+    height:265px;
+    background:linear-gradient(135deg,#f7efd4,#e8efdf);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    position:relative;
+    overflow:hidden;
+}
+
+.details{
+    padding:22px;
+}
+
+.tag{
+    display:inline-block;
+    background:#e6f0e2;
+    color:#2d6932;
+    padding:6px 10px;
+    border-radius:20px;
+    font-size:10px;
+    font-weight:900;
+    letter-spacing:1px;
+}
+
+.tag.gold{
+    background:#fff0bf;
+    color:#986b00;
+}
+
+.details h3{
+    font:700 25px Georgia;
+    margin:15px 0 7px;
+}
+
+.details p{
+    color:#697167;
+    line-height:1.55;
+    min-height:48px;
+}
+
+.buy{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-top:18px;
+}
+
+.price{
+    font-size:24px;
+    font-weight:900;
+    color:#28712e;
+}
+
+/* ================= WRAP PRODUCT ================= */
+
+.pack{
+    width:155px;
+    height:195px;
+    background:#bc8e55;
+    padding:18px;
+    color:white;
+    box-shadow:8px 10px 14px #0002;
+    transform:rotate(-5deg);
+}
+
+.pack b{
+    font:700 17px Georgia;
+}
+
+.pack small{
+    display:block;
+    letter-spacing:3px;
+    font-size:8px;
+}
+
+.pack strong{
+    display:block;
+    margin-top:35px;
+    font-size:20px;
+    color:#244d28;
+}
+
+.cloth{
+    position:absolute;
+    width:110px;
+    height:65px;
+    border-radius:8px;
+    right:35px;
+    bottom:35px;
+    box-shadow:4px 6px 9px #0002;
+}
+
+.cloth1{
+    background:#e7cf58;
+    transform:rotate(9deg);
+}
+
+.cloth2{
+    background:#e8eee0;
+    bottom:67px;
+}
+
+.cloth3{
+    background:#72915e;
+    bottom:98px;
+    transform:rotate(-6deg);
+}
+
+/* ================= LARGE WRAP ================= */
+
+.largeWrap{
+    width:210px;
+    height:125px;
+    background:#e7cf66;
+    border-radius:12px;
+    transform:rotate(-7deg);
+    box-shadow:9px 12px 12px #0002;
+}
+
+.avocado{
+    position:absolute;
+    font-size:55px;
+    right:35px;
+    bottom:40px;
+}
+
+/* ================= HONEY JAR ================= */
+
+.honeyJar{
+    width:185px;
+    height:145px;
+    background:#e9b62d;
+    border-radius:12px 12px 30px 30px;
+    box-shadow:9px 13px 13px #0002;
+    position:relative;
+}
+
+.honeyJar:before{
+    content:"";
+    position:absolute;
+    top:-23px;
+    left:8px;
+    width:169px;
+    height:27px;
+    background:#654921;
+    border-radius:5px;
+}
+
+.jLabel{
+    position:absolute;
+    left:22px;
+    right:22px;
+    top:48px;
+    background:#fff8dc;
+    text-align:center;
+    padding:11px;
+}
+
+.jLabel b{
+    font:700 18px Georgia;
+}
+
+.jLabel small{
+    display:block;
+    font-size:8px;
+    margin-top:5px;
+}
+
+/* ================= GIFT ================= */
+
+.gift{
+    width:180px;
+    height:160px;
+    background:#bc8d54;
+    color:#fff;
+    text-align:center;
+    padding:25px;
+    box-shadow:8px 12px 13px #0002;
+}
+
+.gift b{
+    font:700 17px Georgia;
+}
+
+.gift strong{
+    display:block;
+    font:700 24px Georgia;
+    margin-top:20px;
+}
+
+.giftEm{
+    position:absolute;
+    right:22px;
+    bottom:25px;
+    font-size:27px;
+}
+
+/* ================= FAMILY WRAP ================= */
+
+.roll{
+    width:220px;
+    height:105px;
+    background:repeating-linear-gradient(
+        45deg,
+        #e8d16b 0 16px,
+        #f4edc1 16px 32px
+    );
+    border-radius:12px;
+    box-shadow:8px 12px 13px #0002;
+    transform:rotate(-8deg);
+}
+
+.band{
+    position:absolute;
+    background:#2e6732;
+    color:#fff;
+    padding:8px;
+    font-size:11px;
+    font-weight:900;
+    transform:rotate(-8deg);
+}
+
+.flower{
+    position:absolute;
+    right:30px;
+    top:30px;
+    font-size:45px;
+}
+
+/* ================= STORY ================= */
+
+.story{
+    background:#e8efdf;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:70px;
+    align-items:center;
+    padding:85px 10%;
+}
+
+.story p{
+    font-size:17px;
+    line-height:1.8;
+    color:#596356;
+    margin:20px 0;
+}
+
+.storyArt{
+    height:360px;
+    background:#f7edc9;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:130px;
+}
+
+/* ================= HOW IT WORKS ================= */
+
+.steps{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:18px;
+}
+
+.step{
+    background:white;
+    border:1px solid #e6dfd1;
+    border-radius:12px;
+    padding:25px;
+}
+
+.step b{
+    font-size:27px;
+    color:#d39a17;
+}
+
+.step h3{
+    font:700 23px Georgia;
+    margin:12px 0;
+}
+
+.step p{
+    color:#697267;
+    line-height:1.6;
+}
+
+/* ================= CTA ================= */
+
+.cta{
+    text-align:center;
+    background:#2b5e30;
+    color:white;
+    padding:75px 20px;
+}
+
+.cta h2{
+    font:700 43px Georgia;
+    margin-bottom:10px;
+}
+
+.cta p{
+    color:#dce6d7;
+    margin-bottom:25px;
+}
+
+.cta .green{
+    background:#f3b51b;
+    color:#29251d;
+    border-color:#f3b51b;
+}
+
+/* ================= CONTACT ================= */
+
+.contact{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+}
+
+.contact p{
+    line-height:2;
+    color:#687164;
+    margin-top:20px;
+}
+
+.form{
+    display:grid;
+    gap:12px;
+}
+
+.form input,
+.form textarea{
+    padding:15px;
+    border:1px solid #ddd6c8;
+    border-radius:7px;
+    background:white;
+    font:inherit;
+}
+
+.form textarea{
+    min-height:125px;
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+    background:#1f4223;
+    color:#dbe5d7;
+    padding:35px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    font-size:13px;
+}
+
+/* ================= CART ================= */
+
+.overlay{
+    display:none;
+    position:fixed;
+    inset:0;
+    background:#0007;
+    z-index:40;
+}
+
+.overlay.show{
+    display:block;
+}
+
+.cartPanel{
+    position:fixed;
+    right:-410px;
+    top:0;
+    width:390px;
+    height:100vh;
+    background:white;
+    z-index:50;
+    padding:30px;
+    box-shadow:-10px 0 30px #0003;
+    transition:.3s;
+    overflow:auto;
+}
+
+.cartPanel.show{
+    right:0;
+}
+
+.close{
+    float:right;
+    border:0;
+    background:none;
+    font-size:30px;
+    cursor:pointer;
+}
+
+.item{
+    padding:14px 0;
+    border-bottom:1px solid #eee;
+    display:flex;
+    justify-content:space-between;
+    gap:10px;
+}
+
+.item button{
+    border:0;
+    background:#eee;
+    padding:7px;
+    cursor:pointer;
+}
+
+.total{
+    font-size:22px;
+    font-weight:900;
+    margin:25px 0;
+}
+
+.checkout{
+    width:100%;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:900px){
+
+    nav a{
+        display:none;
+    }
+
+    .hero,
+    .story,
+    .contact{
+        grid-template-columns:1fr;
+    }
+
+    .products{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .steps,
+    .infoStrip{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .infoStrip div{
+        border:0;
+    }
+
+    h1{
+        font-size:55px;
+    }
+}
+
+@media(max-width:600px){
+
+    .products,
+    .steps,
+    .infoStrip{
+        grid-template-columns:1fr;
+    }
+
+    .hero{
+        padding:55px 7%;
+    }
+
+    .heroVisual{
+        transform:scale(.82);
+        transform-origin:center;
+    }
+
+    .head{
+        display:block;
+    }
+
+    .head h2,
+    .story h2,
+    .contact h2{
+        font-size:34px;
+    }
+
+    section{
+        padding:65px 6%;
+    }
+
+    footer{
+        display:block;
+        text-align:center;
+    }
+
+    footer span{
+        display:block;
+        margin:10px;
+    }
+
+    .cartPanel{
+        width:100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header>
+
+<a class="logo" href="#home">
+
+<svg viewBox="0 0 90 90">
+
+<path
+d="M45 7L72 24V54Q45 78 18 54V24Z"
+fill="none"
+stroke="#d39a16"
+stroke-width="4"/>
+
+<path
+d="M18 62Q32 51 42 70Q26 72 18 62Z"
+fill="#2e6b32"/>
+
+<path
+d="M28 52Q17 41 13 26Q29 31 34 47Z"
+fill="#3e7c39"/>
+
+<ellipse
+cx="48"
+cy="30"
+rx="13"
+ry="9"
+fill="#f2b51d"
+stroke="#2b241d"
+stroke-width="2"/>
+
+<ellipse
+cx="42"
+cy="23"
+rx="10"
+ry="6"
+fill="white"
+opacity=".85"
+transform="rotate(-25 42 23)"/>
+
+<ellipse
+cx="55"
+cy="22"
+rx="10"
+ry="6"
+fill="white"
+opacity=".85"
+transform="rotate(25 55 22)"/>
+
+<path
+d="M40 28L58 34M42 24L59 30"
+stroke="#2b241d"
+stroke-width="3"/>
+
+<circle
+cx="38"
+cy="31"
+r="2.5"
+fill="#2b241d"/>
+
+</svg>
+
+<span>
+<b>Bee</b><strong>Fresh</strong>
+<small>WRAPS</small>
+</span>
+
+</a>
+
+<nav>
+
+<a href="#home">Home</a>
+<a href="#shop">Shop</a>
+<a href="#story">Our Story</a>
+<a href="#how">How It Works</a>
+<a href="#contact">Contact</a>
+
+<button class="cartBtn" onclick="openCart()">
+Cart (<span id="count">0</span>)
+</button>
+
+</nav>
+
+</header>
+
+
+<!-- ================= MAIN ================= -->
+
+<main>
+
+<!-- HERO -->
+
+<section id="home" class="hero">
+
+<div>
+
+<div class="kicker">
+NATURAL • REUSABLE • SUSTAINABLE
+</div>
+
+<h1>
+Wrap Fresh.<br>
+<em>Live Green.</em>
+</h1>
+
+<p>
+Natural beeswax food wraps made for everyday kitchens —
+plus pure honey products from the BeeFresh collection.
+</p>
+
+<div class="buttons">
+
+<a class="btn green" href="#shop">
+Shop Now
+</a>
+
+<a class="btn" href="#story">
+Our Story
+</a>
+
+</div>
+
+<div class="features">
+
+<span>✓ Reusable</span>
+<span>✓ Plastic-free</span>
+<span>✓ Natural</span>
+
+</div>
+
+</div>
+
+
+<div class="heroVisual">
+
+<div class="bee">🐝</div>
+
+<div class="honeyBottle">
+
+<div class="bLabel">
+
+<b>BeeFresh</b>
+
+<small>
+RAW FOREST HONEY
+</small>
+
+<strong>
+250g
+</strong>
+
+</div>
+
+</div>
+
+
+<div class="wraps">
+
+<div class="wrap wA"></div>
+<div class="wrap wB"></div>
+<div class="wrap wC"></div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- INFO -->
+
+<div class="infoStrip">
+
+<div>
+<b>01</b> Fresh Food
+<small>Keep food fresh naturally</small>
+</div>
+
+<div>
+<b>02</b> Less Plastic
+<small>Reduce disposable wrap</small>
+</div>
+
+<div>
+<b>03</b> Wash & Reuse
+<small>Use again and again</small>
+</div>
+
+<div>
+<b>04</b> Better Choice
+<small>Made for greener kitchens</small>
+</div>
+
+</div>
+
+
+<!-- SHOP -->
+
+<section id="shop">
+
+<div class="head">
+
+<div>
+
+<div class="kicker">
+BEE FRESH COLLECTION
+</div>
+
+<h2>
+Shop our best sellers
+</h2>
+
+</div>
+
+<p>
+Simple products. Practical sizes. Natural choices.
+</p>
+
+</div>
+
+
+<div class="products">
+
+
+<!-- PRODUCT 1 -->
+
+<article class="card">
+
+<div class="pic">
+
+<div class="pack">
+
+<b>🐝 BeeFresh</b>
+
+<small>WRAPS</small>
+
+<strong>
+STARTER<br>
+3-PACK
+</strong>
+
+</div>
+
+<div class="cloth cloth1"></div>
+<div class="cloth cloth2"></div>
+<div class="cloth cloth3"></div>
+
+</div>
+
+
+<div class="details">
+
+<span class="tag">
+BEST SELLER
+</span>
+
+<h3>
+Starter 3-Pack
+</h3>
+
+<p>
+Small, medium and large wraps for bowls,
+fruit, cheese and snacks.
+</p>
+
+<div class="buy">
+
+<span class="price">
+₹499
+</span>
+
+<button
+class="add"
+onclick="add('Starter 3-Pack',499)">
+Add to Cart
+</button>
+
+</div>
+
+</div>
+
+</article>
+
+
+<!-- PRODUCT 2 -->
+
+<article class="card">
+
+<div class="pic">
+
+<div class="largeWrap"></div>
+
+<div class="avocado">
+🥑
+</div>
+
+</div>
+
+<div class="details">
+
+<span class="tag">
+EVERYDAY
+</span>
+
+<h3>
+Large Food Wrap
+</h3>
+
+<p>
+Extra-large wrap for sandwiches,
+loaves, bowls and meal prep.
+</p>
+
+<div class="buy">
+
+<span class="price">
+₹299
+</span>
+
+<button
+class="add"
+onclick="add('Large Food Wrap',299)">
+Add to Cart
+</button>
+
+</div>
+
+</div>
+
+</article>
+
+
+<!-- PRODUCT 3 -->
+
+<article class="card">
+
+<div class="pic">
+
+<div class="honeyBottle">
+
+<div class="bLabel">
+
+<b>BeeFresh</b>
+
+<small>
+RAW FOREST HONEY
+</small>
+
+<strong>
+250g
+</strong>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="details">
+
+<span class="tag gold">
+NATURAL
+</span>
+
+<h3>
+Raw Forest Honey
+</h3>
+
+<p>
+Pure honey in a reusable glass bottle,
+perfect for breakfast and tea.
+</p>
+
+<div class="buy">
+
+<span class="price">
+₹349
+</span>
+
+<button
+class="add"
+onclick="add('Raw Forest Honey 250g',349)">
+Add to Cart
+</button>
+
+</div>
+
+</div>
+
+</article>
+
+
+<!-- PRODUCT 4 -->
+
+<article class="card">
+
+<div class="pic">
+
+<div class="honeyJar">
+
+<div class="jLabel">
+
+<b>BeeFresh</b>
+
+<small>
+HONEY
+</small>
+
+<strong>
+WILDFLOWER
+</strong>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="details">
+
+<span class="tag">
+FAMILY SIZE
+</span>
+
+<h3>
+Wildflower Honey
+</h3>
+
+<p>
+Rich, floral honey packed in a 500g
+glass jar for the whole family.
+</p>
+
+<div class="buy">
+
+<span class="price">
+₹599
+</span>
+
+<button
+class="add"
+onclick="add('Wildflower Honey 500g',599)">
+Add to Cart
+</button>
+
+</div>
+
+</div>
+
+</article>
+
+
+<!-- PRODUCT 5 -->
+
+<article class="card">
+
+<div class="pic">
+
+<div class="gift">
+
+<b>🐝 BeeFresh</b>
+
+<strong>
+GIFT SET
+</strong>
+
+</div>
+
+<div class="giftEm">
+🍯 + 🌿
+</div>
+
+</div>
+
+<div class="details">
+
+<span class="tag">
+GIFT PICK
+</span>
+
+<h3>
+BeeFresh Gift Box
+</h3>
+
+<p>
+Starter wrap pack plus 250g raw honey
+in a premium gift box.
+</p>
+
+<div class="buy">
+
+<span class="price">
+₹799
+</span>
+
+<button
+class="add"
+onclick="add('BeeFresh Gift Box',799)">
+Add to Cart
+</button>
+
+</div>
+
+</div>
+
+</article>
+
+
+<!-- PRODUCT 6 -->
+
+<article class="card">
+
+<div class="pic">
+
+<div class="roll"></div>
+
+<div class="band">
+BEE<br>
+FRESH
+</div>
+
+<div class="flower">
+🌼
+</div>
+
+</div>
+
+<div class="details">
+
+<span class="tag">
+VALUE PACK
+</span>
+
+<h3>
+Family 5-Pack
+</h3>
+
+<p>
+Five reusable wraps in assorted sizes
+for a busy family kitchen.
+</p>
+
+<div class="buy">
+
+<span class="price">
+₹749
+</span>
+
+<button
+class="add"
+onclick="add('Family 5-Pack',749)">
+Add to Cart
+</button>
+
+</div>
+
+</div>
+
+</article>
+
+</div>
+
+</section>
+
+
+<!-- STORY -->
+
+<section id="story" class="story">
+
+<div class="storyArt">
+🐝
+</div>
+
+<div>
+
+<div class="kicker">
+OUR STORY
+</div>
+
+<h2>
+Small switch.<br>
+Big everyday impact.
+</h2>
+
+<p>
+BeeFresh Wraps is built around one simple idea:
+everyday food storage should not need disposable plastic.
+</p>
+
+<p>
+Our wraps use beeswax and natural materials to create
+flexible covers for bowls, produce, snacks and more.
+</p>
+
+<a class="btn green" href="#how">
+See How It Works
+</a>
+
+</div>
+
+</section>
+
+
+<!-- HOW -->
+
+<section id="how">
+
+<div class="head">
+
+<div>
+
+<div class="kicker">
+HOW IT WORKS
+</div>
+
+<h2>
+Wrap. Store. Wash. Repeat.
+</h2>
+
+</div>
+
+</div>
+
+
+<div class="steps">
+
+<div class="step">
+
+<b>01</b>
+
+<h3>
+Wrap
+</h3>
+
+<p>
+Use the warmth of your hands to shape
+the wrap around food or a bowl.
+</p>
+
+</div>
+
+
+<div class="step">
+
+<b>02</b>
+
+<h3>
+Store
+</h3>
+
+<p>
+Keep fruit, vegetables, cheese,
+snacks and sandwiches covered.
+</p>
+
+</div>
+
+
+<div class="step">
+
+<b>03</b>
+
+<h3>
+Wash
+</h3>
+
+<p>
+Wash gently with cool water and mild
+soap, then air dry.
+</p>
+
+</div>
+
+
+<div class="step">
+
+<b>04</b>
+
+<h3>
+Repeat
+</h3>
+
+<p>
+Reuse your wrap instead of reaching
+for single-use plastic.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- CTA -->
+
+<div class="cta">
+
+<h2>
+Choose natural. Choose better.
+</h2>
+
+<p>
+Fresh food. Less waste. Happier planet.
+</p>
+
+<a class="btn green" href="#shop">
+Shop BeeFresh
+</a>
+
+</div>
+
+
+<!-- CONTACT -->
+
+<section id="contact" class="contact">
+
+<div>
+
+<div class="kicker">
+GET IN TOUCH
+</div>
+
+<h2>
+Let's make your kitchen greener.
+</h2>
+
+<p>
+Email: hello@beefreshwraps.com
+<br>
+Instagram: @beefreshwraps
+</p>
+
+</div>
+
+
+<form
+class="form"
+onsubmit="event.preventDefault();alert('Thanks! We will get back to you.');">
+
+<input
+required
+placeholder="Your name">
+
+<input
+required
+type="email"
+placeholder="Email address">
+
+<textarea
+required
+placeholder="Message"></textarea>
+
+<button class="btn green">
+Send Message
+</button>
+
+</form>
+
+</section>
+
+</main>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+<div class="logo">
+
+<span>
+
+<b>Bee</b>
+<strong>Fresh</strong>
+
+<small>
+WRAPS
+</small>
+
+</span>
+
+</div>
+
+<span>
+Fresh Naturally. Wrap Sustainably.
+</span>
+
+<span>
+© 2026 BeeFresh Wraps
+</span>
+
+</footer>
+
+
+<!-- ================= CART ================= -->
+
+<div
+id="overlay"
+class="overlay"
+onclick="closeCart()">
+</div>
+
+
+<aside
+id="cart"
+class="cartPanel">
+
+<button
+class="close"
+onclick="closeCart()">
+×
+</button>
+
+<h2>
+Your Cart
+</h2>
+
+<div id="items"></div>
+
+<div class="total">
+Total: ₹<span id="total">0</span>
+</div>
+
+<button
+class="checkout"
+onclick="checkout()">
+Checkout
+</button>
+
+</aside>
+
+
+<!-- ================= JAVASCRIPT ================= -->
+
+<script>
+
+let cart = [];
+
+
+function add(name,price){
+
+    let product = cart.find(
+        item => item.name === name
+    );
+
+    if(product){
+
+        product.qty++;
+
+    }else{
+
+        cart.push({
+            name:name,
+            price:price,
+            qty:1
+        });
+
+    }
+
+    render();
+
+    openCart();
+}
+
+
+function remove(index){
+
+    cart.splice(index,1);
+
+    render();
+
+}
+
+
+function render(){
+
+    let count = cart.reduce(
+        (total,item) =>
+        total + item.qty,
+        0
+    );
+
+    let total = cart.reduce(
+        (total,item) =>
+        total + item.price * item.qty,
+        0
+    );
+
+
+    document.getElementById("count").textContent =
+        count;
+
+
+    document.getElementById("total").textContent =
+        total.toLocaleString("en-IN");
+
+
+    const items =
+        document.getElementById("items");
+
+
+    if(cart.length === 0){
+
+        items.innerHTML =
+            "<p>Your cart is empty.</p>";
+
+        return;
+
+    }
+
+
+    items.innerHTML =
+        cart.map((item,index)=>`
+
+        <div class="item">
+
+            <span>
+
+                <b>
+                ${item.name}
+                </b>
+
+                <br>
+
+                ₹${item.price}
+                × ${item.qty}
+
+            </span>
+
+            <button
+            onclick="remove(${index})">
+
+                Remove
+
+            </button>
+
+        </div>
+
+        `).join("");
+
+}
+
+
+function openCart(){
+
+    document
+    .getElementById("cart")
+    .classList
+    .add("show");
+
+    document
+    .getElementById("overlay")
+    .classList
+    .add("show");
+
+}
+
+
+function closeCart(){
+
+    document
+    .getElementById("cart")
+    .classList
+    .remove("show");
+
+    document
+    .getElementById("overlay")
+    .classList
+    .remove("show");
+
+}
+
+
+function checkout(){
+
+    if(cart.length === 0){
+
+        alert(
+            "Your cart is empty."
+        );
+
+        return;
+
+    }
+
+
+    let total =
+        cart.reduce(
+            (sum,item) =>
+            sum + item.price * item.qty,
+            0
+        );
+
+
+    alert(
+        "Demo checkout\n\n" +
+        "Order Total: ₹" +
+        total.toLocaleString("en-IN") +
+        "\n\nConnect Razorpay or another payment gateway for real payments."
+    );
+
+}
+
+
+render();
+
+</script>
+
+</body>
+</html>
